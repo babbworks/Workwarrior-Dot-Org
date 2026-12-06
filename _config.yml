@@ -37,6 +37,20 @@ minima:
 
 permalink: /:year/:month/:day/:title/
 
+# Not site content: the deploy workflow adds WebWarrior at "/" (scripts/assemble.sh).
+exclude:
+  - _app
+  - scripts
+  - tests
+  - webwarrior.ref
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - node_modules
+  - .jekyll-cache
+  - .sass-cache
+
 defaults:
   - scope:
       path: ""
