@@ -3,7 +3,7 @@ Homebase for WW
 
 ## How workwarrior.org is deployed
 
-- `/` is **WebWarrior**, the browser app from [babbworks/webwarrior](https://github.com/babbworks/webwarrior).
+- `/` is **WebWarrior**, the browser app from [babbworks/WebWarrior](https://github.com/babbworks/WebWarrior).
   This Jekyll site sits behind it: its home page is `/about/`, every other URL is unchanged.
 - `.github/workflows/pages.yml` builds Jekyll, then `scripts/assemble.sh` adds WebWarrior at the
   commit named in `webwarrior.ref` and deploys both to GitHub Pages (Pages source: GitHub Actions).
